@@ -77,4 +77,4 @@ jupyter notebook
 
 ## Contact / Credits
 
-Project owner: `fredo123aaa` (GitHub). See repository for original notebooks and the MIT license. citeturn0view0
+Project owner: `fredo123aaa` (GitHub). See repository for original notebooks and the MIT license.
